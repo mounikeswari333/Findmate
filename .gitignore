@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+*serviceAccount*.json
+*firebase-adminsdk*.json
+server/config/serviceAccountKey.json
+server/.env
+
+**/serviceAccountKey.json
+**/*service-account*.json
+# Build & logs
+dist/
+*.log
+npm-debug.log*

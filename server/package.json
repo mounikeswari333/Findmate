@@ -1,0 +1,21 @@
+{
+  "name": "findmate-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Express backend and Firebase integration for FindMate AI",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "check": "node --check index.js && node --check config/firebase.js && node --check middleware/authMiddleware.js && node --check middleware/errorMiddleware.js && node --check middleware/uploadMiddleware.js && node --check services/reportService.js && node --check services/notificationService.js && node --check services/verificationService.js && node --check routes/reportRoutes.js && node --check routes/matchRoutes.js && node --check routes/notificationRoutes.js && node --check routes/verificationRoutes.js && node --check agents/visionAgent.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "firebase-admin": "^13.2.0",
+    "multer": "^2.5.0"
+  }
+}
